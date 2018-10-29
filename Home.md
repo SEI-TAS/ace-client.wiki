@@ -1,2 +1,2 @@
 
-PDF Test: [[files/Sequence-Diagrams.pdf]]
+PDF Test: [[/files/Sequence-Diagrams.pdf]]
