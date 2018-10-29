@@ -1,0 +1,14 @@
+The SEI Implementation for Constrained and Unconstrained Resource Servers consists of four repositories:
+* Client
+* Authorization Server
+* Unconstrained Resource Server
+* Constrained Resource Server
+
+It is an implementation of the ACE Working Group proposal for Authentication and Authorization in Resource-Constrained Environments with two extensions to support operation in disadvantaged environments:
+* RS to AS Pairing
+* Periodic introspection for token revocation
+
+The implementation is based on previous work in establishing trust in disconnected edge environments and explicit threat modeling. Supporting documents for this work are:
+* [Sequence Diagrams](files/Sequence-Diagrams.pdf)
+* [Threat Model Report for Pairing](files/ACE-Threat-Model-Pairing-Report.htm) (produced using Microsoft SDL Modeling Tool)
+* [Threat Model Report for Resource Access](files/ACE-Threat-Model-Resource-Access-Report.htm) (produced using Microsoft SDL Modeling Tool)
