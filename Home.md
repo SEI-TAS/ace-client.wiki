@@ -3,6 +3,7 @@ The SEI Implementation for Constrained and Unconstrained Resource Servers consis
 * [Authorization Server](https://github.com/SEI-TTG/ace-as)
 * [Unconstrained Resource Server](https://github.com/SEI-TTG/ace-rs)
 * [Constrained Resource Server](https://github.com/SEI-TTG/ace-6lbr) - pending open source approval process
+* [Supporting Libraries](https://github.com/SEI-TTG/aaiot-lib)
 
 It is an implementation of the ACE Working Group proposal for Authentication and Authorization in Resource-Constrained Environments with two extensions to support operation in disadvantaged environments:
 * RS to AS Pairing
