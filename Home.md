@@ -1,4 +1,3 @@
-
-PDF Test: [[/files/Sequence-Diagrams.pdf]]
+It works!
 
 [Sequence Diagrams](files/Sequence-Diagrams.pdf)
