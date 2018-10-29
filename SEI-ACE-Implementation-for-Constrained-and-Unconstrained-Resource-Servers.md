@@ -8,7 +8,7 @@ It is an implementation of the ACE Working Group proposal for Authentication and
 * RS to AS Pairing
 * Periodic introspection for token revocation
 
-The implementation is based on previous work in establishing trust in disconnected edge environments and explicit threat modeling. Supporting documents for this work are:
+The implementation is based on previous work in [establishing trusted identities in disconnected edge environments](https://ieeexplore.ieee.org/abstract/document/7774673) and explicit threat modeling. Supporting documents for this work are:
 * [Sequence Diagrams](files/Sequence-Diagrams.pdf)
 * [Threat Model Report for Pairing](files/ACE-Threat-Model-Pairing-Report.htm) (produced using Microsoft SDL Modeling Tool)
 * [Threat Model Report for Resource Access](files/ACE-Threat-Model-Resource-Access-Report.htm) (produced using Microsoft SDL Modeling Tool)
