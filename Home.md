@@ -1,7 +1,7 @@
 The SEI Implementation for Constrained and Unconstrained Resource Servers consists of four repositories:
 * [Client](https://github.com/SEI-TTG/ace-client)
 * [Authorization Server](https://github.com/SEI-TTG/ace-as)
-* Unconstrained Resource Server
+* [Unconstrained Resource Server](https://github.com/SEI-TTG/ace-rs)
 * Constrained Resource Server
 
 It is an implementation of the ACE Working Group proposal for Authentication and Authorization in Resource-Constrained Environments with two extensions to support operation in disadvantaged environments:
