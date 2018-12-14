@@ -1,4 +1,4 @@
-The SEI Implementation for Constrained and Unconstrained Resource Servers consists of five repositories:
+The SEI ACE Implementation for Constrained and Unconstrained Resource Servers consists of five repositories:
 * [Client](https://github.com/SEI-TTG/ace-client)
 * [Authorization Server](https://github.com/SEI-TTG/ace-as)
 * [Unconstrained Resource Server](https://github.com/SEI-TTG/ace-rs)
