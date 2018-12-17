@@ -5,7 +5,7 @@ The SEI ACE Implementation for Constrained and Unconstrained Resource Servers co
 * [Constrained Resource Server](https://github.com/SEI-TTG/ace-6lbr) - token revocation functionality under development
 * [Supporting Libraries](https://github.com/SEI-TTG/aaiot-lib)
 
-It is an implementation of the ACE Working Group proposal for Authentication and Authorization in Resource-Constrained Environments with two extensions to support operation in disadvantaged environments:
+It is an implementation of the ACE Working Group proposal for [Authentication and Authorization in Resource-Constrained Environments](https://datatracker.ietf.org/wg/ace/about/)with two extensions to support operation in disadvantaged environments:
 * RS to AS Pairing
 * Periodic introspection for token revocation
 
