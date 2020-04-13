@@ -19,3 +19,15 @@ In order to use the AAIoT components, the Client and RS need to be first paired 
    * If the Client is in another computer, input its IP address.
 1. A message indicating "Paired completed succesfully" should show up in the AS.
 
+# Permission Setup
+To allow the client to access specific resources of the RS, permissions for it need to be set up in the AS.
+
+1. With the AS running and the client already paired, go to the "Paired Clients" tab.
+1. For the client in the table you want to configure, click on the "Permissions" button.
+1. On the Permissions window that shows up, add each permission:
+  1. Select the IoT device from the drop-down list that you want to give the Client permissions to.
+  1. Select the Scope that you want to allow that client to access.
+  1. Click on Add Permission.
+  1. Repeat these sub-steps until all scopes that are required have been added for this Client.
+1. Close the Permissions window.
+
