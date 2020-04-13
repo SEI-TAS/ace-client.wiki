@@ -19,7 +19,7 @@ In order to use the AAIoT components, the Client and RS need to be first paired 
    * If the Client is in another computer, input its IP address.
 1. A message indicating "Paired completed succesfully" should show up in the AS.
 
-# Permission Setup
+# Client Permissions Setup
 To allow the client to access specific resources of the RS, permissions for it need to be set up in the AS.
 
 1. With the AS running and the client already paired, go to the "Paired Clients" tab.
@@ -30,4 +30,30 @@ To allow the client to access specific resources of the RS, permissions for it n
   1. Click on Add Permission.
   1. Repeat these sub-steps until all scopes that are required have been added for this Client.
 1. Close the Permissions window.
+
+# Token Retrieval
+
+Assuming that a Client, AS and RS are running, have been paired, and permissions to the RS scopes have been properly given for the Client, the following process will allow a Client to get a token for that RS from the AS:
+
+1. On the Client GUI, go to the "Tokens" tab.
+1. Input the ID of the IoT Device (RS) to get the token from, and the scope(s) to get the token for.
+  * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS, as well as the scopes it handles.
+1. If the AS is on another server, input the AS's IP address.
+1. Click on "Request New Token".
+1. If the inputs are correct and the client has permissions for those scopes, a message saying "New token obtained!" should show up. The token should also show up now on the token table.
+
+# Resource Access
+
+The default RS in ace-rs contains the following resources: 
+ * ace/temp: scopes: r_temp (GET)
+ * ace/helloWorld: scopes: HelloWorld (GET)
+ * ace/light: scopes: r_light (GET)
+ * ace/lock: scopes: r_lock, rw_lock (GET, GET&PUT)
+
+Assuming that a Client, AS and RS are running, have been paired, permissions to the RS scopes have been properly given for the Client, and a token for the needed RS and scopes has been obtained, the following process will retrieve resource information from the RS (IoT Device):
+
+1. On the Client GUI, input the ID of the IoT Device (RS) and the resource to access.
+  * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS.
+
+
 
