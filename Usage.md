@@ -1,7 +1,5 @@
 # Pairing Process
-In order to use the AAIOT components, the Client and RS need to be first paired to the AS.
-
-1. Start up the Client as explained on https://github.com/SEI-TAS/ace-client
+In order to use the AAIoT components, the Client and RS need to be first paired to the AS.
 
 ## Pairing AS and RS
 1. Start up the AS server as explained on https://github.com/SEI-TAS/ace-as
