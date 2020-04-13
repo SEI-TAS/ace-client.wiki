@@ -37,7 +37,7 @@ Assuming that a Client, AS and RS are running, have been paired, and permissions
 
 1. On the Client GUI, go to the "Tokens" tab.
 1. Input the ID of the IoT Device (RS) to get the token from, and the scope(s) to get the token for.
-  * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS, as well as the scopes it handles.
+   * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS, as well as the scopes it handles.
 1. If the AS is on another server, input the AS's IP address.
 1. Click on "Request New Token".
 1. If the inputs are correct and the client has permissions for those scopes, a message saying "New token obtained!" should show up. The token should also show up now on the token table.
@@ -53,7 +53,10 @@ The default RS in ace-rs contains the following resources:
 Assuming that a Client, AS and RS are running, have been paired, permissions to the RS scopes have been properly given for the Client, and a token for the needed RS and scopes has been obtained, the following process will retrieve resource information from the RS (IoT Device):
 
 1. On the Client GUI, input the ID of the IoT Device (RS) and the resource to access.
-  * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS.
+   * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS.
+1. Depending on the action:
+  1. Click in "Get Resource" to get that resource's information. The results will show up in the text area below.
+  1. Input the value to send in the text area below, and click on "Put Resource" to send that value.
 
 
 
