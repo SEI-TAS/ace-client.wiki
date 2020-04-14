@@ -13,3 +13,5 @@ The implementation is based on previous work in [establishing trusted identities
 * [Sequence Diagrams](files/Sequence-Diagrams.pdf)
 * [Threat Model Report for Pairing](files/ACE-Threat-Model-Pairing-Report.pdf) (produced using [Microsoft SDL Threat Modeling Tool](https://www.microsoft.com/en-us/sdl/adopt/threatmodeling.aspx))
 * [Threat Model Report for Resource Access](files/ACE-Threat-Model-Resource-Access-Report.pdf) (produced using [Microsoft SDL Threat Modeling Tool](https://www.microsoft.com/en-us/sdl/adopt/threatmodeling.aspx))
+
+To see details on how to use the components, see [[Usage]].
