@@ -7,8 +7,8 @@ In order to use the AAIoT components, the Client and RS need to be first paired 
 1. On the RS command line input, choose "p" to start up the pairing server
 1. On the AS GUI, "Paired IoT Devices" tab, choose either of the pairing buttons to pair the RS.
    * If the RS is in another computer, input its IP address.
-   * If the RS is running on the same computer, it is easier to click on Pair W/O Camera. This is less secure but will use some default values to encrypt the pairing channel.
-   * The "Pair New IoT Device" button assumes you have a webcam set up in the computer running AS, and a QR code with the key to be used to secure the pairing channel. Details on this: (TODO)
+   * If the RS is running on the same computer, it is easier to click on "Pair W/O Camera". This is less secure as it will use a default key to encrypt the pairing channel, but is simpler to use.
+   * The "Pair New IoT Device" button assumes you have a webcam set up in the computer running AS, and a QR code with the key associated to the RS to be used to secure the pairing channel. Details on this: (TODO)
 1. A message indicating "Paired completed succesfully" should show up in the AS.
 
 ## Pairing AS and Client
