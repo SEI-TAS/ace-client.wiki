@@ -46,9 +46,11 @@ Assuming that a Client, AS and RS are running, have been paired, and permissions
 
 Assuming that a Client, AS and RS are running, have been paired, permissions to the RS scopes have been properly given for the Client, and a token for the needed RS and scopes has been obtained, the following process will retrieve resource information from the RS (IoT Device):
 
+1. On the RS/IoT Device, ensure the resource server is running. In the command line, choose "s" to start it.
 1. On the Client GUI, input the ID of the IoT Device (RS) and the resource to access.
    * You can refer to the "Paired IoT Devices" tab in the AS GUI to get the id of the RS.
    * You can refer to https://github.com/SEI-TAS/ace-rs to see the list of available resources.
+   * Ensure that the IP and ports are consistent with the location and configured ports of the RS.
 1. Depending on the action:
   1. Click in "Get Resource" to get that resource's information. The results will show up in the text area below.
   1. Input the value to send in the text area below, and click on "Put Resource" to send that value.
